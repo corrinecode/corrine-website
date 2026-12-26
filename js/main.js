@@ -264,7 +264,7 @@ async function loadSingleArticle() {
     }
 
     // Update page title
-    document.title = `${article.title} | Your Name`;
+    document.title = `${article.title} | Corrine Ciani`;
 
     // Build the article HTML
     let html = `
@@ -536,7 +536,7 @@ async function loadSinglePost() {
     }
 
     // Update page title
-    document.title = `${post.title} | Your Name`;
+    document.title = `${post.title} | Corrine Ciani`;
 
     // Build the post HTML
     let html = `
